@@ -58,7 +58,7 @@ void BongoCat::show() {
 	this->addChild(shadow);
 
 	auto optsMenu = CCMenu::create();
-	optsMenu->giveMenuTouchPriority();
+	optsMenu->giveMenuTouchPriority(CCTouchDispatcher::get()->getTargetPrio());
 	optsMenu->setPosition(ccp(29.5, -23.5));
 	optsMenu->setAnchorPoint(ccp(0, 0));
 	optsMenu->setScale(0.5);
